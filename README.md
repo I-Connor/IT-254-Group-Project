@@ -369,4 +369,4 @@ Firmware behaviour on a tracking update:
 ## Course
 
 IT254 — Raspberry Pi and Arduino group project. This repository is my individual
-contribution: the vision and control application, and the pan servo firmware.
+contribution: I found the Hugging Face model that would be used to track and give the box that displays around a person. I also helped research and test that the camera would be able to pick up on a person and follow them where they moved. I used AI to help ease some of the process of creating and exporting the model to the pi. I created the document and had the team combine work into a google doc as well as reached out to manage our time wisely and discuss future steps to benefit the building of the project. 
